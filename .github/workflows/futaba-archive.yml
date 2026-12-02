@@ -47,6 +47,7 @@ env:
   BUNDLE_COMPACT_MIN_MB: "50"  # replaced thread copies in the open bundle: rewrite the zip at seal time if they wasted this much
   IA_ITEM_START: "1"           # first item number, only used when no saved counter exists yet
   IA_COLLECTION: "opensource"
+  IA_UPLOAD_CONCURRENCY: "2"   # bundles uploaded at the same time (oldest first); 1 = one at a time
   IA_MEDIATYPE: "data"
   STATE_BRANCH: "futaba-state"
   GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
