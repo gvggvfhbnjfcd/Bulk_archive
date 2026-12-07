@@ -49,7 +49,7 @@ env:
   IA_COLLECTION: "opensource"
   IA_UPLOAD_CONCURRENCY: "3"   # bundles uploaded at the same time (oldest first); 1 = one at a time
   IA_MEDIATYPE: "data"
-  HANDOFF_GRACE_MINUTES: "10"  # at the end, let running IA uploads finish this long before handing the rest over
+  HANDOFF_GRACE_MINUTES: "50"  # at the end, let running IA uploads finish this long before handing the rest over
   HANDOFF_TAG: "futaba-handoff"   # the release whose assets carry unfinished bundles to the next job
   STATE_BRANCH: "futaba-state"
   GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
