@@ -61,7 +61,7 @@ env:
 jobs:
   archive:
     runs-on: ubuntu-latest
-    timeout-minutes: 358       # 5 h of archiving + time to upload the last bundle
+    timeout-minutes: 359       # 5 h of archiving + time to upload the last bundle
     steps:
       - uses: actions/checkout@v4
 
