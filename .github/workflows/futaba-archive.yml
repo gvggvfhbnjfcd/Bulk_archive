@@ -49,7 +49,7 @@ env:
   IA_COLLECTION: "opensource"
   IA_UPLOAD_CONCURRENCY: "3"   # bundles uploaded at the same time (oldest first); 1 = one at a time
   IA_MEDIATYPE: "data"
-  HANDOFF_GRACE_MINUTES: "30"  # at the end, let running IA uploads finish this long before handing the rest over
+  HANDOFF_GRACE_MINUTES: "20"  # at the end, let running IA uploads finish this long before handing the rest over
   HANDOFF_TAG: "futaba-handoff"   # the release whose assets carry unfinished bundles to the next job
   STATE_BRANCH: "futaba-state"
   CHAIN_NEXT_RUN: "1"          # when a run ends normally it queues the next run itself; the cron is only the backup
